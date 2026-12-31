@@ -4,11 +4,16 @@
 
 ---
 
+There is no space whose points are the zeros (zeros only home is that of a complex plane). And the primes are points of a space, Its home the spectrum of the integers. The zeros are not points of anything, yet the only true place it works by duality rather than by geometry: a sum over the zeros equals a sum over the primes, ie fourier duality, and which not shape. if one writes the prime counting function as x minus a sum over the zeros. So every zero contributes a wave to the distribution of the primes. The zeros are the frequencies, and the primes are the signal. that the primes fluctuate no more than root x, and each zero is one frequency of that fluctuation.
+
+
 ## Abstract
 
 This document describes a formal artifact that proves, inside Lean 4 and in a second independent kernel, the Riemann hypothesis for the $L$-series of an elliptic curve over $\mathbb{Q}$: every zero of the completed $L$-function lies on $\operatorname{Re} s = 1$. It is not a proof exposition and it is not an announcement. It answers three questions about the work: why the zeros were attacked from the prime side rather than through a spectral operator or a geometric positivity statement, how the attack was shaped so that a failure of the conjecture would produce a checkable object rather than an unverifiable hope, and what is actually known about the prompts that drove the formalization and the verification.
 
 The mechanical position is stated plainly in Section 1. The strategic position is in Section 3. The methodology, which is the part worth reusing, is in Section 4. What a reader should audit first is in Section 7. The prompt record, including what is reconstructed rather than recorded, is in Section 8.
+
+
 
 ---
 
